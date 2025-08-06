@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalogación y Archivo</title>
+  <style>
+    :root {
+      --color1: #2F4156;
+      --color2: #567C8D;
+      --color3: #C8D9E6;
+      --color4: #F5EFEB;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: var(--color4);
+      color: var(--color1);
+    }
+
+    header {
+      background: var(--color2);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      border-bottom: 5px solid var(--color1);
+    }
+
+    h1.animar {
+      animation: zoomIn 1s ease-in-out;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.5); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .subtitulo {
+      font-style: italic;
+      color: var(--color3);
+    }
+
+    .info-imagen {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background-color: var(--color3);
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 10px;
+      max-width: 900px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .info-imagen .texto {
+      flex: 1;
+    }
+
+    .info-imagen .imagen {
+      flex: 1;
+      text-align: center;
+    }
+
+    .info-imagen img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      color: var(--color1);
+      border-bottom: 2px solid var(--color2);
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li::before {
+      content: "📌 ";
+      color: var(--color1);
+      font-weight: bold;
+    }
+
+    .frase blockquote {
+      font-size: 1.3em;
+      font-style: italic;
+      text-align: center;
+      padding: 30px;
+      background: var(--color4);
+      border-left: 6px solid var(--color2);
+      margin: 0;
+      color: var(--color1);
+    }
+
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 900px;
+      margin: 20px auto;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      border: none;
+    }
+
+    footer {
+      background: var(--color1);
+      color: var(--color4);
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .info-imagen {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .info-imagen .texto, .info-imagen .imagen {
+        width: 100%;
+      }
+
+      header h1 {
+        font-size: 1.8em;
+      }
+
+      .frase blockquote {
+        font-size: 1.1em;
+      }
+    }
+    .videos-multiples {
+        padding: 20px;
+        max-width: 1000px;
+        margin: 30px auto;
+        background: var(--color3);
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .videos-multiples h2 {
+        text-align: center;
+        color: var(--color1);
+        margin-bottom: 20px;
+        border-bottom: 2px solid var(--color2);
+        padding-bottom: 10px;
+    }
+
+    .video-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .video-item {
+        flex: 1 1 300px;
+        max-width: 400px;
+        aspect-ratio: 16 / 9;
+        position: relative;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .video-item iframe {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="animar">📁 Catalogación y Archivo</h1>
+    <p class="subtitulo">Organizar el pasado, preservar el presente, facilitar el futuro</p>
+  </header>
+
+  <section class="info-imagen">
+    <div class="texto">
+      <h2>🎯 Objetivos del Curso</h2>
+      <ul>
+        <li>Comprender los principios fundamentales de la catalogación.</li>
+        <li>Aplicar técnicas de archivo físico y digital.</li>
+        <li>Desarrollar habilidades de organización documental.</li>
+      </ul>
+    </div>
+    <div class="imagen">
+      <img src="imagen1.png" alt="Archivos físicos organizados">
+    </div>
+  </section>
+
+  <section class="info-imagen">
+    <div class="texto">
+      <h2>📘 Contenidos Principales</h2>
+      <ul>
+        <li>Tipos de archivos: activos, semiactivos, inactivos.</li>
+        <li>Clasificación documental: alfabética, numérica, cronológica.</li>
+        <li>Uso de herramientas tecnológicas en archivos.</li>
+      </ul>
+    </div>
+    <div class="imagen">
+      <img src="imagen2.png" alt="Archivos digitales en computadora">
+    </div>
+  </section>
+
+  <section class="info-imagen">
+    <div class="texto">
+      <h2>🛠️ Aplicaciones Prácticas</h2>
+      <ul>
+        <li>Organización de archivos empresariales.</li>
+        <li>Diseño de sistemas de archivo eficientes.</li>
+        <li>Soporte documental para decisiones administrativas.</li>
+      </ul>
+    </div>
+    <div class="imagen">
+      <img src="imagen3.png" alt="Aplicación de archivo en oficina">
+    </div>
+  </section>
+
+  <section class="frase">
+    <blockquote>
+      “Un documento bien archivado es una historia bien contada y una solución encontrada.”
+    </blockquote>
+  </section>
+
+  <section class="videos">
+    <h2>🎥 Videos Informativos</h2>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/RJM3tl0i5hQ" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>  
+  <section class="videos-multiples">
+    <h2>📺 Galería de Videos</h2>
+    <div class="video-grid">
+      <div class="video-item">
+        <iframe src="https://www.youtube.com/embed/U-oRFS5au8k" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="video-item">
+        <iframe src="https://www.youtube.com/embed/YU1BwLyf1GA" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="video-item">
+        <iframe src="https://www.youtube.com/embed/RBhWOmeDzMM" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>  
+  <footer>
+    <p>&copy; 2025 Beberly Gabriela de Lima, Leal Sosa - 6to Perito Contador, todos los derechos reservados para usos educativos.</p>
+  </footer>
+</body>
+</html>
